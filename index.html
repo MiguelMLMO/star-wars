@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SWAPI-The Star Wars API</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">SWAPI-The Star Wars API</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="./html/personagens.html">Personagens</a></li>
+          <li class="nav-item"><a class="nav-link" href="./html/planetas.html">Planetas</a></li>
+          <li class="nav-item"><a class="nav-link" href="./html/filmes.html">Filmes</a></li>
+          <li class="nav-item"><a class="nav-link" href="./html/veiculos.html">Veículos</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero-section text-center text-white d-flex align-items-center">
+    <div class="container">
+      <h1 class="display-4 fw-bold mb-3">SWAPI Explorer</h1>
+      <p class="lead mb-4">Descubra informações do universo Star Wars de forma simples.</p>
+    </div>
+  </header>
+
+  <!--secao-->
+  <main class="container py-5">
+    <div class="row g-4">
+
+      <div class="col-md-3 mb-4">
+        <div class="card h-100">
+          <img src="./img/imgMenuFundo/persoinicio.jpeg" width="200" height="200" class="card-img-top"
+            alt="Personagens">
+          <div class="card-body text-center">
+            <h5 class="card-title">Personagens</h5>
+            <p class="card-text">Descubra mais sobre os heróis e vilões.</p>
+            <a href="./html/personagens.html" class="btn btn-primary">Ver</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3 mb-4">
+        <div class="card h-100">
+          <img src="./img/imgMenuFundo/filme.jpg" width="200" height="200" class="card-img-top" alt="Filmes">
+          <div class="card-body text-center">
+            <h5 class="card-title">Filmes</h5>
+            <p class="card-text">A saga completa em detalhes.</p>
+            <a href="./html/filmes.html" class="btn btn-primary">Ver</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3 mb-4">
+        <div class="card h-100">
+          <img src="./img/imgMenuFundo/nave.jpg" width="200" height="200" class="card-img-top" alt="Naves">
+          <div class="card-body text-center">
+            <h5 class="card-title">Veículos</h5>
+            <p class="card-text">Veículos, fabricantes e muito mais.</p>
+            <a href="./html/veiculos.html" class="btn btn-primary">Ver</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3 mb-4">
+        <div class="card h-100">
+          <img src="./img/imgMenuFundo/planetas.jpg" width="200" height="200" class="card-img-top" alt="Planetas">
+          <div class="card-body text-center">
+            <h5 class="card-title">Planetas</h5>
+            <p class="card-text">Climas, populações e terrenos.</p>
+            <a href="./html/planetas.html" class="btn btn-primary">Ver</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="bg-dark text-light text-center py-3 mt-5">
+    <p class="mb-0">© 2025 Star Wars Miguel Lorenzo — Todos os direitos reservados.</p>
+    <small>Dados fornecidos pela SWAPI • Projeto acadêmico</small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
